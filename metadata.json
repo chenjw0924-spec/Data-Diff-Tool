@@ -1,0 +1,5 @@
+{
+  "name": "智能对数助手 (Data Diff Tool)",
+  "description": "高效、安全的在线数据比对工具，支持 Excel/CSV 格式，自动识别差异并导出明细。",
+  "requestFramePermissions": []
+}
